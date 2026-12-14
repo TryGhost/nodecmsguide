@@ -5,3 +5,7 @@ packages:
 
 allowBuilds:
   esbuild: true
+
+overrides:
+  # Remove once SVGO and css-select both support patched css-what releases.
+  'css-what@^7.0.0': ^8.1.0
